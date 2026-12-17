@@ -43,3 +43,14 @@ so a plain password never reaches disk.
 2. Username availability filter (Bloom / Cuckoo)
 3. Login rate limiting, with an attack script
 4. Signup and login frontend pages
+
+## Episode 2 - DevOps ke liye System Design
+
+This chapter is Episode 2 of the "DevOps ke liye System Design" video series.
+
+- `main.py` in this folder is the exact code shown in the episode, so what
+  you see on screen is what you get here.
+- Known limitation, found while testing: bcrypt rejects passwords longer
+  than 72 bytes, so a very long password makes signup return 500.
+  AI-generated code must be tested. This is shown in the episode.
+- Publish checklist: password hashing is only step 1. Do not publish yet.
